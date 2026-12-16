@@ -1,14 +1,58 @@
-# How-to-set-opacity-of-the-Blazor-chart
+# How to set opacity in a Syncfusion Blazor Chart
 
-This article explains how to set opacity of the Blazor Chart Component.
+## Overview
 
-**Changing the Opacity of the Blazor chart**
+This sample demonstrates how to customize the transparency of a chart series in Syncfusion [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts). The implementation renders a `SplineArea` series using the `SfChart` component and applies transparency through the [`ChartSeries.Opacity`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html#Syncfusion_Blazor_Charts_ChartSeries_Opacity) property.
 
-[Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) provides support to change the opacity of series color. By setting, the [Opacity](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartSeries.html#Syncfusion_Blazor_Charts_ChartSeries_Opacity) property of series value between 0 and 1, you can change the opacity of series color.
+The sample binds a strongly typed collection of country-based data to the chart and displays the series using a semi-transparent green fill. Adjusting series opacity is useful when visualizing overlapping chart elements, improving readability, and highlighting important data without completely obscuring underlying chart content.
 
-The following code example illustrates this.
+## Features
 
-**Index.razor**
+- **Series opacity customization** - Demonstrates how to adjust the opacity of chart series to control their visual appearance.
+- **Transparent data visualization** - Applies transparency effects to chart elements for improved visual presentation.
+- **Multiple series comparison** - Enhances the visibility of overlapping series by using opacity settings to distinguish data sets.
+- **Improved data focus** - Highlights important data while reducing the visual prominence of secondary information.
+- **Customizable appearance** - Allows opacity values to be configured based on specific design and reporting requirements.
+- **Enhanced Chart readability** - Improves the interpretation of densely populated charts through controlled transparency effects.
+- **Interactive visualization support** - Combines opacity settings with chart features such as tooltips, legends, and data labels.
+- **Flexible styling options** - Demonstrates how chart aesthetics can be tailored without modifying the underlying data.
+- **Syncfusion Chart integration** - Showcases the appearance customization capabilities of the Syncfusion Blazor Chart component.
+
+## Prerequisites
+
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
+
+## How to run the project
+
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`ChartOpacity.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `ChartOpacity.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
+
+## Code example:
 
 ```cshtml
 
@@ -59,15 +103,8 @@ The following screenshot illustrate the output of the above code snippet.
 
 ![](/opacity.png)
 
-**Conclusion**
+## References
 
-I hope you enjoyed learning how to set opacity of Blazor Chart Component.
+* **Documentation**: https://help.syncfusion.com/chart-sdk/blazor/charts/chart-types/spline-area#series-customization
 
-You can refer to our [Blazor Chart feature tour](https://www.syncfusion.com/blazor-components/blazor-charts) page to know about its other groundbreaking feature representations and [documentation](https://blazor.syncfusion.com/documentation/chart/getting-started), and how to quickly get started for configuration specifications. You can also explore our [Blazor Chart example](https://blazor.syncfusion.com/demos/chart/line?theme=bootstrap5) to understand how to create and manipulate data.
-
-For current customers, you can check out our components from the [License and Downloads](https://www.syncfusion.com/sales/teamlicense) page. If you are new to Syncfusion, you can try our 30-day [free trial](https://www.syncfusion.com/downloads/blazor) to check out our other controls.
-
-If you have any queries or require clarifications, please let us know in the comments section below. You can also contact us through our [support forums](https://www.syncfusion.com/forums), [support portal](https://support.syncfusion.com/create), or [feedback portal](https://www.syncfusion.com/feedback/blazor-components?control=charts). We are always happy to assist you!
-
-
-
+* **Online example**: https://blazor.syncfusion.com/demos/chart/spline-area?theme=fluent2
